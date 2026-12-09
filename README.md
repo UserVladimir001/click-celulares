@@ -5,7 +5,7 @@ Estudiantes :
 Vladimir Chavarria Trujillo 
 Yheimy Elvis Llanos Venegas
 
-desarrollada con React.js, TypeScript, CSS3, React Router y Vite.
+
 
 ## Instalación y ejecución
 ```bash
@@ -33,7 +33,4 @@ src/
 └── estilos/           global.css: estilos y temas
 ```
 
-## Cambios útiles
-- Ubicación del mapa y datos de contacto: `src/datos/tienda.ts`
-- Tipo de cambio: `src/utilidades/funciones.ts` (CAMBIO)
-- Textos: `src/datos/textos.ts`
+
